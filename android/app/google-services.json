@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "166781958880",
+    "firebase_url": "https://mail-management-e2ac1.firebaseio.com",
+    "project_id": "mail-management-e2ac1",
+    "storage_bucket": "mail-management-e2ac1.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166781958880:android:74c5c06b8a8af960fd2e85",
+        "android_client_info": {
+          "package_name": "com.hauler.transportation"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "166781958880-mh06hutghk2m1r1p2dr58oldb4tfhutk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAzOsbUAKnIFA7M2QKA1D0tP656tpltkw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "166781958880-mh06hutghk2m1r1p2dr58oldb4tfhutk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

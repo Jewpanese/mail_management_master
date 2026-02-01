@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>166781958880-h7oe62ipl9ihdm4i9chkstius3rtmhug.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.166781958880-h7oe62ipl9ihdm4i9chkstius3rtmhug</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBLA6N3xFwHjWZsWfJicFBqJUZ9QuTejXU</string>
+	<key>GCM_SENDER_ID</key>
+	<string>166781958880</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.mailManagementMaster</string>
+	<key>PROJECT_ID</key>
+	<string>mail-management-e2ac1</string>
+	<key>STORAGE_BUCKET</key>
+	<string>mail-management-e2ac1.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:166781958880:ios:f8e23d83735c914efd2e85</string>
+	<key>DATABASE_URL</key>
+	<string>https://mail-management-e2ac1.firebaseio.com</string>
+</dict>
+</plist>
